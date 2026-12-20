@@ -10,3 +10,5 @@ Edit `src/template.html` (English) and the translation lists in `src/build.py`, 
     python3 src/build.py
 
 This regenerates `index.html`, `fr/index.html`, `ht/index.html` and `es/index.html`. Commit those generated files too.
+
+Kreyòl copy reviewed and approved (Dec 2026).
